@@ -511,3 +511,9 @@ We actively seek collaboration with:
 · Sovereignty and governance think tanks
 
 For research partnerships: research@meroe-forge.dev
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `IMPLEMENTATION`
